@@ -91,3 +91,4 @@ $env:NAMA_KANTIN="Kantin Budi"; npm start
 
 - **Jangan mengubah `id` elemen HTML yang sudah ada** (misalnya `id="total"`). Juri memakai id tersebut untuk menilai aplikasimu secara otomatis.
 - **Jangan mengubah nama field API yang sudah ada** (misalnya `subtotal`, `pajak`, `total`).
+"# kantin-online" 
